@@ -1,0 +1,14 @@
+[project]
+name = "translate"
+version = "0.1.0"
+description = "Automated bulk translation for Ren'Py game scripts using DeepL and Chrome DevTools Protocol (CDP)."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "requests>=2.33.1",
+    "websocket-client>=1.9.0",
+]
+
+[project.scripts]
+cdp-translate = "main:main"

@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.rpyc
+*.bak
+
+# Virtual environments
+.venv
+env/
+venv/
+ENV/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+browser_cache/
+*.log
+*_dictionary.csv
+*_translated.rpy
+*_wrapped.rpy
+.env
